@@ -1,0 +1,62 @@
+<div class="sidp-components">
+    <h1>Groupe de boutons</h1>
+
+    <sidp-button-group>
+        <sidp-button onclick="alert('text de base 1')" text>text libellé de base1</sidp-button>
+        <sidp-button onclick="alert('text de base 2')" text>text libellé de base2</sidp-button>
+    </sidp-button-group>
+
+    <sidp-button-group>
+        <sidp-button onclick="alert('text de base 1')" text>text libellé de base1</sidp-button>
+        <sidp-button onclick="alert('text de base 2')" text>text libellé de base2</sidp-button>
+        <sidp-button id="bt-open-gtext-menutext" icon="arrow_drop_down" text></sidp-button>
+    </sidp-button-group>
+    <sidp-menu anchor="bt-open-gtext-menutext">
+        <sidp-menu-item headline="text menu 1" onclick="alert('text 1')"></sidp-menu-item>
+        <sidp-menu-item headline="text menu 2" onclick="alert('text 2')"></sidp-menu-item>
+    </sidp-menu>
+
+    <sidp-button-group>
+        <sidp-button onclick="alert('filled de base 1')" filled>filled libellé de base1</sidp-button>
+        <sidp-button onclick="alert('filled de base 2')" filled>filled libellé de base2</sidp-button>
+        <sidp-button id="bt-open-gfilled-menufilled" icon="arrow_drop_down" filled></sidp-button>
+    </sidp-button-group>
+    <sidp-menu anchor="bt-open-gfilled-menufilled">
+        <sidp-menu-item headline="filled menu 1" onclick="alert('filled 1')"></sidp-menu-item>
+        <sidp-menu-item headline="filled menu 2" onclick="alert('filled 2')"></sidp-menu-item>
+    </sidp-menu>
+
+    <sidp-button-group>
+        <sidp-button onclick="alert('filled de base 11')" filled disabled>filled désactivé</sidp-button>
+        <sidp-button onclick="alert('filled de base 12')" class="danger" filled>filled libellé de base12</sidp-button>
+        <sidp-button id="bt-open-gfilled2-menufilled" icon="arrow_drop_down" filled>options</sidp-button>
+    </sidp-button-group>
+    <sidp-menu anchor="bt-open-gfilled2-menufilled">
+        <sidp-menu-item headline="filled menu 11" onclick="alert('filled 11')"></sidp-menu-item>
+        <sidp-menu-item headline="filled menu 12" onclick="alert('filled 12')"></sidp-menu-item>
+    </sidp-menu>
+
+    <sidp-button-group>
+        <sidp-button onclick="alert('filled de base 11')" filled disabled>filled désactivé</sidp-button>
+        <sidp-button onclick="alert('filled de base 12')" class="danger" filled>filled libellé de base12</sidp-button>
+        <sidp-button id="bt-open-gfilled3-menufilled" icon="arrow_drop_down" trailing-icon filled>autres options...</sidp-button>
+    </sidp-button-group>
+    <sidp-menu anchor="bt-open-gfilled3-menufilled">
+        <sidp-menu-item headline="filled menu 11" onclick="alert('filled 11')"></sidp-menu-item>
+        <sidp-menu-item headline="filled menu 12" onclick="alert('filled 12')"></sidp-menu-item>
+    </sidp-menu>
+
+    <form onsubmit="alert('Formulaire envoyé');return false;">
+        <sidp-button-group>
+            <sidp-button type="button" onclick="alert('outlined de base 1')" outlined>outlined libellé de base1</sidp-button>
+            <sidp-button type="button" onclick="alert('outlined de base 2')" outlined disabled>outlined désactivé</sidp-button>
+            <sidp-button type="submit" style="background-color: #C21F39" outlined>Submit form</sidp-button>
+            <sidp-button type="button" id="bt-open-goutlined-menuoutlined" icon="arrow_drop_down" outlined></sidp-button>
+        </sidp-button-group>
+        <sidp-menu anchor="bt-open-goutlined-menuoutlined">
+            <sidp-menu-item headline="outlined menu 1" onclick="alert('outlined 1')"></sidp-menu-item>
+            <sidp-menu-item headline="outlined menu 2" onclick="alert('outlined 2')"></sidp-menu-item>
+        </sidp-menu>
+    </form>
+</div>
+

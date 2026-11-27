@@ -1,0 +1,246 @@
+@import "shoelace-light.css";
+@import "sidp-theme.css";
+
+@font-face {
+    font-family: 'Material Symbols Outlined';
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: swap;
+    src: url(../fonts/material-symbols-outlined.woff2) format('woff2');
+}
+
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined', sans-serif;
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+    -moz-font-feature-settings: 'liga';
+    -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+    /* composants SIDP */
+    --sidp-primary: var(--sidp-color-blue-950);
+    --sidp-background: var(--sidp-color-blue-50);
+    --sidp-highlight: var(--sidp-color-blue-200);
+    --sidp-on-primary: #ffffff;
+    --sidp-on-background: #000000;
+    --sidp-error: var(--sidp-color-red-700);
+    --sidp-error-background: var(--sidp-color-red-50);
+    --sidp-warning: var(--sidp-color-amber-700);
+    --sidp-warning-background: var(--sidp-color-amber-50);
+    --sidp-success: var(--sidp-color-green-700);
+    --sidp-success-background: var(--sidp-color-green-50);
+    --sidp-info: var(--sidp-color-sky-700);
+    --sidp-info-background: var(--sidp-color-sky-50);
+    --sidp-drawer-width: 12rem;
+    --sidp-drawer-height: 100%;
+    /* composants Material 2 */
+    --mdc-theme-primary: var(--sidp-primary);
+    /* composants Material 3 */
+    --md-sys-color-primary: var(--sidp-primary);
+    --md-sys-color-primary-container: var(--sidp-primary);
+    --md-sys-color-on-primary: var(--sidp-on-primary);
+    --md-sys-color-on-primary-container: var(--sidp-on-primary);
+    --md-sys-color-secondary: var(--sidp-primary);
+    --md-sys-color-secondary-container: var(--sidp-primary);
+    --md-sys-color-on-secondary: var(--sidp-on-primary);
+    --md-sys-color-on-secondary-container: var(--sidp-on-primary);
+    --md-sys-color-error: var(--sidp-error);
+    --md-sys-color-error-container: var(--sidp-error);
+    --md-sys-color-on-error: var(--sidp-error);
+    --md-sys-color-on-error-container: var(--sidp-error);
+    --md-sys-color-outline: var(--sidp-primary);
+    --md-linear-progress-track-color: var(--sidp-background);
+    --md-switch-track-color: var(--sidp-background);
+    --md-menu-container-color: var(--sidp-on-primary);
+    --md-menu-item-selected-container-color: var(--sidp-highlight);
+    --md-menu-item-selected-label-text-color: var(--sidp-on-background);
+}
+
+/* permet de cacher les web components qui ne sont pas encore chargés */
+:not(:defined) {
+    visibility: hidden;
+}
+
+html {
+    font-family: Roboto, var(--sl-font-sans), sans-serif;
+    font-size: var(--sidp-font-size-medium);
+    line-height: var(--sidp-line-height-normal);
+    letter-spacing: var(--sidp-letter-spacing-normal);
+}
+
+body {
+    background-color: var(--sidp-background);
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 0;
+    transition: opacity 75ms ease-out;
+
+    &.htmx-swapping, &.htmx-added {
+        opacity: 0;
+    }
+}
+
+h1, h2, h3, h4 {
+    font-weight: var(--sidp-font-weight-normal);
+    line-height: 1.1;
+    margin: 0;
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.25rem;
+    margin-top: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+h3 {
+    font-size: 1.125rem;
+    margin-top: 1rem;
+    margin-bottom: 0.625rem;
+}
+
+h4 {
+    font-size: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+sidp-icon-button:not([disabled]) > sidp-icon {
+    color: var(--sidp-button-color, var(--sidp-primary));
+}
+
+sidp-icon-button[filled]:not([disabled]) > sidp-icon {
+    color: var(--sidp-filled-button-label-color, var(--sidp-on-primary));
+}
+
+[slot=app-bar-actions] sidp-icon {
+    color: var(--sidp-on-primary) !important;
+}
+
+.sl-toast-stack {
+    top: 50px;
+}
+
+.table-container {
+    background: white;
+    overflow: auto;
+    padding-bottom: 0;
+    border-radius: clamp(1px, 0.2em, 4px);
+    box-shadow: 0 2px 1px -1px rgba(0, 0, 0, .2),
+    0 1px 1px 0 rgba(0, 0, 0, .14),
+    0 1px 3px 0 rgba(0, 0, 0, .12);
+}
+
+table {
+    width: 100%;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    white-space: nowrap;
+    border-spacing: 1px;
+    border-collapse: collapse;
+}
+
+thead {
+    top: 0;
+    position: sticky;
+    background-color: white;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+    z-index: 4;
+}
+
+thead > tr.header {
+    background-color: color-mix(in srgb, var(--sidp-highlight) 90%, black);
+}
+
+thead > tr {
+    text-wrap: initial;
+    border: 0;
+}
+
+tfoot {
+    border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+tr {
+    height: 3.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+table.dense tr {
+    height: 2.2rem;
+}
+
+td, th {
+    padding: 0 1rem;
+}
+
+th {
+    color: var(--sidp-on-background);
+    font-weight: var(--sidp-font-weight-semibold);
+    text-align: left;
+    text-overflow: ellipsis;
+}
+
+tbody > tr:hover {
+    background-color: var(--sidp-background);
+}
+
+tbody > tr[selectable]:hover {
+    cursor: pointer;
+}
+
+tr:last-of-type {
+    border-bottom: 0;
+}
+
+th.number,
+td.number {
+    text-align: right;
+}
+
+th.icon,
+td.icon {
+    --sidp-icon-size: 20px;
+    line-height: 1rem;
+    --md-icon-button-state-layer-height: 20px;
+    --md-icon-button-state-layer-width: 20px;
+}
+
+th.icon-sibling,
+td.icon-sibling {
+    padding-left: 7px;
+}
+
+tr.error,
+td.error {
+    background-color: var(--sidp-error-background);
+}
+
+tr.warning,
+td.warning {
+    background-color: var(--sidp-warning-background);
+}
+
+tr.success,
+td.success {
+    background-color: var(--sidp-success-background);
+}

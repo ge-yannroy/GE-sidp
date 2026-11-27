@@ -1,0 +1,89 @@
+<div class="sidp-components">
+    <h1>Sélecteur avec auto-complétion</h1>
+
+    <h2>Défaut</h2>
+    <sidp-combobox label="OS préféré" placeholder="Indiquer l'OS préféré">
+        <sidp-combobox-option value="windows7">Windows 7</sidp-combobox-option>
+        <sidp-combobox-option value="windows10">Windows 10</sidp-combobox-option>
+        <sidp-combobox-option value="windows11">Windows 11</sidp-combobox-option>
+        <sidp-combobox-option value="debian">Linux Debian</sidp-combobox-option>
+        <sidp-combobox-option value="ubuntu">Linux Ubuntu</sidp-combobox-option>
+        <sidp-combobox-option value="mint">Linux Mint</sidp-combobox-option>
+        <sidp-combobox-option value="fedora">Linux Fedora</sidp-combobox-option>
+        <sidp-combobox-option value="macOs11">Mac OS 11</sidp-combobox-option>
+        <sidp-combobox-option value="macOs12">Mac OS 12</sidp-combobox-option>
+        <sidp-combobox-option value="macOs13">Mac OS 13</sidp-combobox-option>
+        <sidp-combobox-option value="macOs14">Mac OS 14</sidp-combobox-option>
+    </sidp-combobox>
+
+    <h2>Avec option pré-sélectionnée</h2>
+    <sidp-combobox label="OS préféré" placeholder="Indiquer l'OS préféré">
+        <sidp-combobox-option value="windows7">Windows 7</sidp-combobox-option>
+        <sidp-combobox-option value="windows10" selected>Windows 10</sidp-combobox-option>
+        <sidp-combobox-option value="windows11">Windows 11</sidp-combobox-option>
+        <sidp-combobox-option value="debian">Linux Debian</sidp-combobox-option>
+        <sidp-combobox-option value="ubuntu">Linux Ubuntu</sidp-combobox-option>
+        <sidp-combobox-option value="mint">Linux Mint</sidp-combobox-option>
+        <sidp-combobox-option value="fedora">Linux Fedora</sidp-combobox-option>
+        <sidp-combobox-option value="macOs11">Mac OS 11</sidp-combobox-option>
+        <sidp-combobox-option value="macOs12">Mac OS 12</sidp-combobox-option>
+        <sidp-combobox-option value="macOs13">Mac OS 13</sidp-combobox-option>
+        <sidp-combobox-option value="macOs14">Mac OS 14</sidp-combobox-option>
+    </sidp-combobox>
+
+    <h2>Avec saisie libre</h2>
+    <p>Ce mode permet de saisir un texte qui n'est pas dans la liste des options.</p>
+    <sidp-combobox label="OS préféré" placeholder="Indiquer l'OS préféré ou saisir un autre OS" allow-free-input maxLength="20">
+        <sidp-combobox-option value="windows7">Windows 7</sidp-combobox-option>
+        <sidp-combobox-option value="windows10">Windows 10</sidp-combobox-option>
+        <sidp-combobox-option value="windows11">Windows 11</sidp-combobox-option>
+        <sidp-combobox-option value="debian">Linux Debian</sidp-combobox-option>
+        <sidp-combobox-option value="ubuntu">Linux Ubuntu</sidp-combobox-option>
+        <sidp-combobox-option value="mint">Linux Mint</sidp-combobox-option>
+        <sidp-combobox-option value="fedora">Linux Fedora</sidp-combobox-option>
+        <sidp-combobox-option value="macOs11">Mac OS 11</sidp-combobox-option>
+        <sidp-combobox-option value="macOs12">Mac OS 12</sidp-combobox-option>
+        <sidp-combobox-option value="macOs13">Mac OS 13</sidp-combobox-option>
+        <sidp-combobox-option value="macOs14">Mac OS 14</sidp-combobox-option>
+    </sidp-combobox>
+
+    <h2>Avec saisie libre obligatoire</h2>
+    <h2>Formulaire de test</h2>
+    <p>Ce mode permet de saisir un texte qui n'est pas dans la liste des options tout en rendant le champ obligatoire.</p>
+    <p><strong>Note:</strong> Après modification du composant, la valeur soumise sera identique au texte affiché.</p>
+
+    <form onsubmit="
+        const combobox = this.querySelector('sidp-combobox');
+        const value = combobox.value || 'Aucune';
+
+        // Trouver le texte affiché correspondant à la valeur
+        let displayText = value;
+        if (value !== 'Aucune') {
+            const selectedOption = Array.from(combobox.querySelectorAll('sidp-combobox-option'))
+                .find(option => option.value === value);
+
+            if (selectedOption) {
+                displayText = selectedOption.textContent;
+            }
+        }
+
+        // Simulation du comportement souhaité (après modification du composant)
+        const simulatedValue = displayText;
+
+        alert('Valeur actuelle : ' + value +
+              '\nTexte affiché : ' + displayText +
+              '\n\nAprès modification du composant :' +
+              '\nValeur soumise : ' + simulatedValue);
+        return false;
+    ">
+        <sidp-combobox id="test-combobox" label="OS préféré (obligatoire)" placeholder="Indiquer l'OS préféré" required-with-free-input>
+            <sidp-combobox-option value="windows10">Windows 10</sidp-combobox-option>
+            <sidp-combobox-option value="ubuntu">Linux Ubuntu</sidp-combobox-option>
+            <sidp-combobox-option value="macOs14">Mac OS 14</sidp-combobox-option>
+        </sidp-combobox>
+        <button type="submit" style="margin-top: 10px; padding: 5px 10px;">Soumettre</button>
+    </form>
+
+    <!-- Espace supplémentaire en bas de page -->
+    <div style="height: 100px;"></div>
+</div>

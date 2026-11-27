@@ -1,0 +1,73 @@
+<div class="sidp-components">
+    <h1>Formulaire</h1>
+    <form id="test-form">
+        <h2>Champ texte</h2>
+        <h3><sidp-text-field id="sidp-text" name="sidp-text" label="Âge" type="integer" min="18" max="60" required></sidp-text-field></h3>
+        <h3><sidp-text-field id="sidp-text-decimal" name="sidp-text-decimal" label="Décimal avec step à .01" type="number" step=".01" min="-100" max="100" style="--sidp-text-field-width: 250px;"></sidp-text-field></h3>
+        <h3><sidp-text-field id="sidp-text-avs" name="sidp-text-avs" label="Numéro AVS" type="avs"></sidp-text-field></h3>
+        <h3><sidp-text-field id="sidp-text-tel-ch" name="sidp-text-tel-ch" label="Tel Suisse" type="tel_ch"></sidp-text-field></h3>
+        <h3><sidp-text-field id="sidp-text-tel-fr" name="sidp-text-tel-fr" label="Tel Français" type="tel_fr"></sidp-text-field></h3>
+        <h3><sidp-text-field id="sidp-text-iban-ch" name="sidp-text-iban-ch" label="IBAN" type="iban_ch" style="--sidp-text-field-width: 250px;"></sidp-text-field></h3>
+        <br>
+        <h3>Checkboxes</h3>
+        <sidp-checkbox checked name="sidp-checkbox" value="A" label="Option A"></sidp-checkbox>
+        <sidp-checkbox name="sidp-checkbox" value="B" label="Option B"></sidp-checkbox>
+        <sidp-checkbox name="sidp-checkbox" value="C" label="Option C"></sidp-checkbox>
+        <h3>Bouton radio</h3>
+        <sidp-radio required label="Option 1" name="sidp-radio" value="1"></sidp-radio>
+        <sidp-radio label="Option 2" name="sidp-radio" value="2"></sidp-radio>
+        <sidp-radio label="Option 3" name="sidp-radio" value="3"></sidp-radio>
+        <br>
+        <h2>Sélecteur</h2>
+        <sidp-select required id="select-input" name="select-input" label='Fruit préféré'>
+            <sidp-select-option value="pomme"><div slot="headline">Pomme</div></sidp-select-option>
+            <sidp-select-option value="abricot"><div slot="headline">Abricot</div></sidp-select-option>
+            <sidp-select-option value="avocat"><div slot="headline">Avocat</div></sidp-select-option>
+            <sidp-select-option value="raisin"><div slot="headline">Raisin</div></sidp-select-option>
+            <sidp-select-option value="radis"><div slot="headline">Radis</div></sidp-select-option>
+            <sidp-select-option value="orange"><div slot="headline">Orange</div></sidp-select-option>
+        </sidp-select>
+        <br>
+        <h2>Sélecteur Autocomplete</h2>
+        <sidp-combobox id="combo-input" name="combo-input" label="OS préféré" placeholder="Indiquer l'OS préféré">
+            <sidp-combobox-option value="windows7">Windows 7</sidp-combobox-option>
+            <sidp-combobox-option value="windows10">Windows 10</sidp-combobox-option>
+            <sidp-combobox-option value="windows11">Windows 11</sidp-combobox-option>
+            <sidp-combobox-option selected value="debian">Linux Debian</sidp-combobox-option>
+            <sidp-combobox-option value="ubuntu">Linux Ubuntu</sidp-combobox-option>
+            <sidp-combobox-option value="mint">Linux Mint</sidp-combobox-option>
+            <sidp-combobox-option value="fedora">Linux Fedora</sidp-combobox-option>
+            <sidp-combobox-option value="macOs11">Mac OS 11</sidp-combobox-option>
+            <sidp-combobox-option value="macOs12">Mac OS 12</sidp-combobox-option>
+            <sidp-combobox-option value="macOs13">Mac OS 13</sidp-combobox-option>
+            <sidp-combobox-option value="macOs14">Mac OS 14</sidp-combobox-option>
+        </sidp-combobox>
+        <h2>Sélecteur de date</h2>
+        <sidp-date-picker id="startPeriod-input"
+                          name="startPeriod-input"
+                          label="Date de naissance"
+                          min="2020-01-01"
+                          max="2024-12-31"
+                          style="--sidp-date-picker-scale: 0.8;"
+                          required>
+        </sidp-date-picker>
+        <h3>Switch</h3>
+        <sidp-switch required label-after="J'ai pas lu et j'accepte quand même"></sidp-switch>
+        <br>
+        <br>
+        <sidp-button type="reset" outlined>reset</sidp-button>
+        <sidp-button filled>submit</sidp-button>
+    </form>
+    <br>
+    <span id="sidp-text-value" style="display: none;"></span>
+    <span id="sidp-text-decimal-value" style="display: none;"></span>
+    <span id="sidp-text-avs-value" style="display: none;"></span>
+    <span id="sidp-text-tel-ch-value" style="display: none;"></span>
+    <span id="sidp-text-tel-fr-value" style="display: none;"></span>
+    <span id="sidp-text-iban-ch-value" style="display: none;"></span>
+    <span id="checkbox-value" style="display: none;"></span>
+    <span id="radio-value" style="display: none;"></span>
+    <span id="select-value" style="display: none;"></span>
+    <span id="combo-value" style="display: none;"></span>
+    <span id="startPeriod-value" style="display: none;"></span>
+</div>

@@ -1,0 +1,15 @@
+<div class="sidp-components">
+    <h1>Snackbar</h1>
+    <sidp-button id="bt-open-snackbar-default" filled icon="open_in_browser">Snackbar par défaut.</sidp-button>
+    <sidp-button id="bt-open-snackbar-action" filled icon="open_in_browser">Snackbar avec bouton d'action.</sidp-button>
+    <sidp-button id="bt-open-snackbar-dismiss" filled icon="open_in_browser">Snackbar avec bouton fermer.</sidp-button>
+    <sidp-snackbar id="sidp-snackbar-default" text="Snackbar par défaut."></sidp-snackbar>
+    <sidp-snackbar id="sidp-snackbar-action" text="Snackbar avec bouton d'action.">
+        <sidp-button slot="action">ACTION</sidp-button>
+    </sidp-snackbar>
+    <sidp-snackbar id="sidp-snackbar-dismiss" text="Snackbar avec bouton pour fermer." timeout="-1">
+        <sidp-icon-button slot="dismiss">
+            <sidp-icon>close</sidp-icon>
+        </sidp-icon-button>
+    </sidp-snackbar>
+</div>

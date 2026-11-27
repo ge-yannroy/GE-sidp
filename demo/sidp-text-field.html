@@ -1,0 +1,48 @@
+<div class="sidp-components">
+    <h1>Champ texte</h1>
+
+    <h2>Défaut</h2>
+    <sidp-text-field label="Default" autofocus></sidp-text-field>
+
+    <h2>Entouré</h2>
+    <sidp-text-field outlined label="Outlined" placeholder="Écrire quelque chose"></sidp-text-field>
+
+    <h2>Rempli</h2>
+    <sidp-text-field filled label="Filled" placeholder="Écrire quelque chose"></sidp-text-field>
+
+    <h2>Lecture Seule</h2>
+    <sidp-text-field readonly label="lecture seule" value="Non modifiable"></sidp-text-field>
+
+    <h2>En erreur</h2>
+    <sidp-text-field label="Avec texte erreur" error="Veuillez saisir une valeur !"></sidp-text-field>
+
+    <h2>Zone de texte</h2>
+    <sidp-text-field label="TextArea" type="textarea" rows="3"></sidp-text-field>
+    <sidp-text-field type="textarea" placeholder="Écrire quelque chose"></sidp-text-field>
+
+    <h2>Icônes</h2>
+    <sidp-text-field supporting-text="Leading icon" leading-icon="search"></sidp-text-field>
+    <sidp-text-field supporting-text="Trailing icon" trailing-icon="error"></sidp-text-field>
+
+    <h2>Préfixe et suffixe</h2>
+    <sidp-text-field label="Montant en dollar"
+                     type="number"
+                     value="0"
+                     prefix-text="$"
+                     suffix-text=".00"></sidp-text-field>
+
+    <h2>Autres types</h2>
+    <sidp-text-field label="Number" type="number"></sidp-text-field>
+    <sidp-text-field label="Décimal avec step à .01" type="number" step=".01" min="-100" max="100" style="--sidp-text-field-width: 213px;"></sidp-text-field>
+    <sidp-text-field label="Integer" type="integer"></sidp-text-field>
+    <sidp-text-field label="URL" type="url"></sidp-text-field>
+    <sidp-text-field label="E-mail" type="email"></sidp-text-field>
+    <sidp-text-field label="Password" type="password"></sidp-text-field>
+    <sidp-text-field label="Search" type="search"></sidp-text-field>
+    <sidp-text-field label="Tel" type="tel"></sidp-text-field>
+    <sidp-text-field label="Numéro AVS" type="avs"></sidp-text-field>
+    <sidp-text-field label="Tel Suisse" type="tel_ch"></sidp-text-field>
+    <sidp-text-field label="Tel Français" type="tel_fr"></sidp-text-field>
+    <sidp-text-field label="IBAN" type="iban_ch" style="--sidp-text-field-width: 250px;"></sidp-text-field>
+    <sidp-text-field label="Heure" type="time" style="--sidp-text-field-width: 250px;"></sidp-text-field>
+</div>

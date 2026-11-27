@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SIDP Web Components</title>
+    <script src="/src/components/index.js" type="module"></script>
+    <script src="/demo/script/index.js?v=1" defer></script>
+    <link rel="stylesheet" href="/demo/styles/styles.css?v=1">
+    <link rel="stylesheet" href="/src/css/sidp-base.css">
+</head>
+<body>
+<sidp-app-shell app-title="SIDP Web Components">
+    <sidp-icon-button slot="app-bar-actions">
+        <sidp-icon filled>person</sidp-icon>
+    </sidp-icon-button>
+    <sidp-list slot="app-nav-drawer" id="nav-menu" selectable>
+        <sidp-list-item text="Alerte" data-component="sidp-alert" data-has-script></sidp-list-item>
+        <sidp-list-item text="Arbre" data-component="sidp-tree"></sidp-list-item>
+        <sidp-list-item text="App shell" data-component="sidp-app-shell"></sidp-list-item>
+        <sidp-list-item text="Barre de navigation" data-component="sidp-top-app-bar"></sidp-list-item>
+        <sidp-list-item text="Bouton" data-component="sidp-button" data-has-script></sidp-list-item>
+        <sidp-list-item text="Boutons groupés" data-component="sidp-button-group" data-has-script></sidp-list-item>
+        <sidp-list-item text="Bouton icône" data-component="sidp-icon-button"></sidp-list-item>
+        <sidp-list-item text="Bouton radio" data-component="sidp-radio"></sidp-list-item>
+        <sidp-list-item text="Breadcrumb" data-component="sidp-breadcrumb"></sidp-list-item>
+        <sidp-list-item text="Carte" data-component="sidp-card"></sidp-list-item>
+        <sidp-list-item text="Champ informatif" data-component="sidp-info"></sidp-list-item>
+        <sidp-list-item text="Champ texte" data-component="sidp-text-field"></sidp-list-item>
+        <sidp-list-item text="Checkbox" data-component="sidp-checkbox"></sidp-list-item>
+        <sidp-list-item text="Chip" data-component="sidp-chip" data-has-script></sidp-list-item>
+        <sidp-list-item text="Éditeur de texte" data-component="sidp-text-editor" data-has-script></sidp-list-item>
+        <sidp-list-item text="Dialog" data-component="sidp-dialog" data-has-script></sidp-list-item>
+        <sidp-list-item text="Drawer" data-component="sidp-drawer" data-has-script></sidp-list-item>
+        <sidp-list-item text="Formulaire" data-component="sidp-form" data-has-script></sidp-list-item>
+        <sidp-list-item text="Icône" data-component="sidp-icon"></sidp-list-item>
+        <sidp-list-item text="Indicateur de progression" data-component="sidp-progress"></sidp-list-item>
+        <sidp-list-item text="Liste" data-component="sidp-list"></sidp-list-item>
+        <sidp-list-item text="Menu" data-component="sidp-menu"></sidp-list-item>
+        <sidp-list-item text="Panel" data-component="sidp-panel" data-has-script></sidp-list-item>
+        <sidp-list-item text="Sélecteur" data-component="sidp-select"></sidp-list-item>
+        <sidp-list-item text="Sélecteur avec auto-complétion" data-component="sidp-combobox"></sidp-list-item>
+        <sidp-list-item text="Sélecteur de date" data-component="sidp-date-picker"></sidp-list-item>
+        <sidp-list-item text="Snackbar" data-component="sidp-snackbar" data-has-script></sidp-list-item>
+        <sidp-list-item text="Switch" data-component="sidp-switch"></sidp-list-item>
+        <sidp-list-item text="Tableau" data-component="sidp-table"></sidp-list-item>
+        <sidp-list-item text="Tabs" data-component="sidp-tabs" data-has-script></sidp-list-item>
+        <sidp-list-item text="Titre" data-component="sidp-title"></sidp-list-item>
+        <sidp-list-item text="Tooltip" data-component="sidp-tooltip"></sidp-list-item>
+    </sidp-list>
+    <main class="demo">
+        <div class="sidp-components">
+            <h2>SIDP Web Components</h2>
+            <p>Bienvenue sur la page de démo des composants Web pour le SIDP.</p>
+            <p>Utilisez les menus sur la gauche pour naviguer entre les différentes pages dédiées aux
+                composants implémentés à ce jour.</p>
+        </div>
+    </main>
+</sidp-app-shell>
+</body>
+</html>

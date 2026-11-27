@@ -1,0 +1,43 @@
+<div class="sidp-components">
+    <h1>Boîte de dialogue par défaut</h1>
+    <sidp-button filled id="bt-open-dialog-default">Ouvrir le dialog</sidp-button>
+    <sidp-dialog id="dialog-demo-default">
+        <div slot="headline">Titre du dialog</div>
+        <form slot="content" id="dialog-default-demo-form" method="dialog">
+            Contenu du dialog !
+        </form>
+        <div slot="actions">
+            <sidp-button outlined form="dialog-default-demo-form">Fermer</sidp-button>
+        </div>
+    </sidp-dialog>
+</div>
+
+<div class="sidp-components">
+    <h1>Boîte de dialog avec valeur retournée</h1>
+    <sidp-button filled id="bt-open-dialog-return-value">Ouvrir le dialog</sidp-button>
+    <sidp-dialog id="dialog-return-value-demo">
+        <div slot="headline">Titre du dialog</div>
+        <form slot="content" id="dialog-return-value-demo-form" method="dialog">
+            Contenu du dialog !
+        </form>
+        <div slot="actions">
+            <sidp-button outlined form="dialog-return-value-demo-form" value="Annuler">Annuler</sidp-button>
+            <sidp-button filled form="dialog-return-value-demo-form" value="OK">OK</sidp-button>
+        </div>
+    </sidp-dialog>
+    <span id="dialog-return-value-return-value" style="display: none;"></span>
+</div>
+
+<div class="sidp-components">
+    <h1>Boîte de dialogue modale</h1>
+    <sidp-button filled id="bt-open-dialog-modal">Ouvrir le dialog</sidp-button>
+    <sidp-dialog id="dialog-demo-modal" modal>
+        <div slot="headline">Titre du dialog</div>
+        <form slot="content" id="dialog-modal-demo-form" method="dialog">
+            Ne peut être fermée qu'avec le bouton "Fermer" !
+        </form>
+        <div slot="actions">
+            <sidp-button outlined form="dialog-modal-demo-form">Fermer</sidp-button>
+        </div>
+    </sidp-dialog>
+</div>

@@ -1,0 +1,49 @@
+<div class="sidp-components" style="flex-grow: 1">
+    <h1>Panel</h1>
+    <h2>Fermé (par défaut)</h2>
+    <div>
+        <sidp-panel>
+            <div slot="summary">Panneau fermé au chargement</div>
+            <div slot="content">
+                <div>Contenu du panel</div>
+            </div>
+        </sidp-panel>
+    </div>
+    <h2>Ouvert</h2>
+    <div>
+        <sidp-panel id="#panel" open>
+            <div slot="summary">
+                <div>Résumé affiché lorsque le panel est fermé.</div>
+            </div>
+            <div slot="content">
+                <div>Contenu du panel affiché lorsqu'il est ouvert.</div>
+                <sidp-button id="panel-button" filled>Fermer le panel</sidp-button>
+            </div>
+        </sidp-panel>
+    </div>
+    <h2>Résumé toujours visible</h2>
+    <div>
+        <sidp-panel summary-always-visible>
+            <div slot="summary">
+                <div>Résumé toujours visible.</div>
+            </div>
+            <div slot="content">
+                <div>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque pharetra egestas massa ac
+                    porta. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
+                    In rhoncus ante sit amet tincidunt egestas. Duis faucibus cursus tortor, sed molestie felis lacinia
+                    eget. In hac habitasse platea dictumst. Vivamus egestas orci ut urna accumsan, vitae varius odio
+                    ultricies. Proin lectus ante, consequat quis lobortis et, lobortis in arcu. Morbi vel cursus nisi.
+                    Aenean eu ultrices est, at accumsan ipsum. Pellentesque a lacinia diam. Nulla lacinia lorem nibh, et
+                    lacinia metus tincidunt vitae.
+
+                    Aliquam suscipit purus a enim lobortis ullamcorper. Quisque vitae pulvinar felis, malesuada
+                    tincidunt erat. Aliquam libero velit, bibendum ut tempus eget, pretium nec orci. Nunc lobortis arcu
+                    sit amet risus bibendum facilisis. Donec porttitor, dolor at facilisis tempor, metus eros
+                    condimentum elit, eget efficitur dolor eros nec arcu. Donec lacus leo, tincidunt a diam in, auctor
+                    tempus lectus. Etiam vulputate nibh sit amet nulla elementum vulputate.
+                </div>
+            </div>
+        </sidp-panel>
+    </div>
+</div>

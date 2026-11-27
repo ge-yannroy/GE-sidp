@@ -1,0 +1,54 @@
+<div class="sidp-components top-app-bar-demo">
+    <h1>Drawer</h1>
+
+    <div class="sidp-drawer-demo">
+        <h2>Défaut</h2>
+        <sidp-top-app-bar>
+            <span slot="title">Application</span>
+            <sidp-drawer>
+                <sidp-list>
+                    <sidp-list-item text="Menu 1"></sidp-list-item>
+                    <sidp-list-item text="Menu 2"></sidp-list-item>
+                </sidp-list>
+                <div slot="appContent">
+                    <p>Contenu principal...</p>
+                </div>
+            </sidp-drawer>
+        </sidp-top-app-bar>
+    </div>
+
+    <div class="sidp-drawer-demo">
+        <h2>Dismissible</h2>
+        <sidp-top-app-bar id="demo-drawer-dismissible-topappbar">
+            <sidp-icon-button slot="navigationIcon">
+                <sidp-icon filled style="color: #ffffff">menu</sidp-icon>
+            </sidp-icon-button>
+            <span slot="title">Application</span>
+            <sidp-drawer id="demo-drawer-dismissible" type="dismissible" open>
+                <sidp-list>
+                    <sidp-list-item text="Menu 1"></sidp-list-item>
+                    <sidp-list-item text="Menu 2"></sidp-list-item>
+                </sidp-list>
+                <div slot="appContent">
+                    <p>Contenu principal...</p>
+                </div>
+            </sidp-drawer>
+        </sidp-top-app-bar>
+    </div>
+
+    <div class="sidp-drawer-demo">
+        <h2>Modal</h2>
+        <p>Semble pas fait pour être utilisé trop bas dans le DOM.</p>
+        <sidp-button id="bt-open-drawer-exemple" outlined icon="open_in_new">Voir un exemple</sidp-button>
+    </div>
+</div>
+
+<style>
+    .sidp-drawer-demo {
+        height: 300px;
+    }
+
+    .sidp-drawer-demo sidp-drawer::part(drawer) {
+        height: 15%;
+    }
+</style>

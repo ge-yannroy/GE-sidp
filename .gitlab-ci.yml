@@ -1,0 +1,59 @@
+include:
+  - component: $COMPOSANTS_MOYENS_DEV_URL/topics/project-topics@main
+default:
+  tags:
+    - 'for:application-project'
+    - 'host:restricted-container'
+    - 'net:gold-dev'
+
+cache:
+  key: one-key-to-rule-them-all
+  paths:
+    - .m2/repository
+
+variables:
+  # config Maven
+  MAVEN_CLI_OPTS: "-s .m2-settings.xml --batch-mode --errors --fail-at-end --show-version -DinstallAtEnd=true -DdeployAtEnd=true"
+  MAVEN_OPTS: "-Dmaven.repo.local=$CI_PROJECT_DIR/.m2/repository"
+
+  # ajout du Topic gitlab identifiant ce projet comme un candidat APPSEC
+  # https://git.devops.etat-ge.ch/DEVELOPPEUR-CTI/appsec/11693-appsec-services-doc
+  # via le composant $COMPOSANTS_MOYENS_DEV_URL/topics/project-topics@main
+  CANDIDAT_APPSEC_CI_TOPIC_NAME: ci-candidat-appsec
+
+stages:
+  - build
+  - release
+
+.tpl_build: &tpl_build
+  image: $DOCKER_URL/ch/ge/cti/build/ubi-jdk-maven-node:U10.2-20260602_224058-J21-M3.9.16-N24.18.0
+
+maven build:
+  <<: *tpl_build
+  stage: build
+  script:
+    - npm config set registry $NPM_REGISTRY_URL
+    - export NODE_OPTIONS=--openssl-legacy-provider
+    - mvn $MAVEN_CLI_OPTS $MAVEN_OPTS dependency:tree clean install -U -DskipTests=true
+  rules:
+    # Le build ne se déclenche que depuis l'interface web ou s'il y a un nouveau push ET que le nom de la branche ne correspond PAS à une release
+    # La regexp ne peut pas être récupérée d'une variable à cause d'un bug Gitlab, cf https://gitlab.com/gitlab-org/gitlab/-/issues/35438
+    - if: $CI_PIPELINE_SOURCE == "web" || ($CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_TAG !~ /^([0-9]+)\.([0-9]+)\.([0-9]+)(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?(?:\+[0-9A-Za-z-]+)?$/)
+      when: on_success
+  coverage: '/Code coverage: ([0-9]{1,3}.[0-9]*) %/'
+  artifacts:
+    expire_in: 30 days
+    when: always
+
+release:
+  <<: *tpl_build
+  stage: release
+  script:
+    - echo "Deploy the release tag $CI_COMMIT_TAG"
+    - npm config set registry $NPM_REGISTRY_URL
+    - export NODE_OPTIONS=--openssl-legacy-provider
+    - mvn $MAVEN_CLI_OPTS $MAVEN_OPTS versions:set -DnewVersion=$CI_COMMIT_TAG versions:commit
+    - mvn $MAVEN_CLI_OPTS $MAVEN_OPTS clean deploy -DskipTests=true
+  rules:
+    # Exécute ce job uniquement à la création d'un tag.
+    - if: $CI_COMMIT_TAG =~ /^([0-9]+)\.([0-9]+)\.([0-9]+)(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?(?:\+[0-9A-Za-z-]+)?$/

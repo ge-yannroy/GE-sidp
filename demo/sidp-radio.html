@@ -1,0 +1,21 @@
+<div class="sidp-components sidp-radio-custom-color">
+    <h1>Bouton radio</h1>
+    <h2>Défaut</h2>
+    <form>
+        <sidp-radio label="Option 1" name="default" value="1"></sidp-radio>
+        <sidp-radio label="Option 2" name="default" value="2" checked></sidp-radio>
+        <sidp-radio label="Option 3" name="default" value="3"></sidp-radio>
+    </form>
+    <h2>Désactivé</h2>
+    <div>
+        <sidp-radio label="Option 1" name="disabled" value="1" disabled></sidp-radio>
+        <sidp-radio label="Option 2" name="disabled" value="2" disabled></sidp-radio>
+        <sidp-radio label="Option 3" name="disabled" value="3" disabled></sidp-radio>
+    </div>
+</div>
+
+<style>
+    .sidp-radio-custom-color {
+        --sidp-radio-color: #0b6b67;
+    }
+</style>

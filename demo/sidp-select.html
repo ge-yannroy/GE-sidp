@@ -1,0 +1,50 @@
+<div class="sidp-components">
+    <style>
+        sidp-select {
+            --sidp-select-width: 300px;
+        }
+    </style>
+    <h1>Sélecteur</h1>
+    <h2>Défaut</h2>
+    <div>
+        <sidp-select style="--sidp-select-width: 100%;">
+            <sidp-select-option></sidp-select-option>
+            <sidp-select-option value="pomme"><div slot="headline">Pomme</div></sidp-select-option>
+            <sidp-select-option value="abricot"><div slot="headline">Abricot</div></sidp-select-option>
+            <sidp-select-option value="avocat"><div slot="headline">Avocat</div></sidp-select-option>
+            <sidp-select-option value="raisin"><div slot="headline">Raisin</div></sidp-select-option>
+            <sidp-select-option value="radis"><div slot="headline">Radis</div></sidp-select-option>
+            <sidp-select-option value="orange"><div slot="headline">Orange</div></sidp-select-option>
+        </sidp-select>
+    </div>
+    <h2>Rempli</h2>
+    <div>
+        <sidp-select filled label='Fruit préféré'>
+            <sidp-select-option></sidp-select-option>
+            <sidp-select-option value="pomme"><div slot="headline">Pomme</div></sidp-select-option>
+            <sidp-select-option value="abricot"><div slot="headline">Abricot</div></sidp-select-option>
+            <sidp-select-option value="avocat"><div slot="headline">Avocat</div></sidp-select-option>
+            <sidp-select-option value="raisin"><div slot="headline">Raisin</div></sidp-select-option>
+            <sidp-select-option value="radis"><div slot="headline">Radis</div></sidp-select-option>
+            <sidp-select-option value="orange"><div slot="headline">Orange</div></sidp-select-option>
+        </sidp-select>
+    </div>
+    <h2>Désactivé</h2>
+    <div>
+        <sidp-select label='Fruit préféré' disabled>
+            <sidp-select-option value="pomme" selected><div slot="headline">Pomme</div></sidp-select-option>
+        </sidp-select>
+    </div>
+    <h2>Erreur</h2>
+    <div>
+        <sidp-select filled label='Fruit préféré' error="Ce champ est obligatoire">
+            <sidp-select-option></sidp-select-option>
+            <sidp-select-option value="pomme"><div slot="headline">Pomme</div></sidp-select-option>
+            <sidp-select-option value="abricot"><div slot="headline">Abricot</div></sidp-select-option>
+            <sidp-select-option value="avocat"><div slot="headline">Avocat</div></sidp-select-option>
+            <sidp-select-option value="raisin"><div slot="headline">Raisin</div></sidp-select-option>
+            <sidp-select-option value="radis"><div slot="headline">Radis</div></sidp-select-option>
+            <sidp-select-option value="orange"><div slot="headline">Orange</div></sidp-select-option>
+        </sidp-select>
+    </div>
+</div>

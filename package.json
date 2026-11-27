@@ -1,0 +1,46 @@
+{
+  "name": "sidp-web-components",
+  "version": "1.0.0",
+  "description": "image:https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/badges/main/pipeline.svg[link=\"https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/-/commits/main\",title=\"pipeline status\"] image:https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/badges/main/coverage.svg[link=\"https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/-/commits/main\",title=\"coverage report\"]",
+  "main": "web-dev-server.config.js",
+  "type": "module",
+  "scripts": {
+    "build": "npx rollup -c",
+    "start": "web-dev-server",
+    "test": "wtr --coverage",
+    "test:prod": "set MODE=prod && npm run test",
+    "test:prod:watch": "set MODE=prod && npm run test:watch",
+    "test:watch": "wtr --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components.git"
+  },
+  "author": "OCSIN - SIDP",
+  "license": "ISC",
+  "dependencies": {
+    "@material/mwc-drawer": "^0.27.0",
+    "@material/mwc-snackbar": "^0.27.0",
+    "@material/mwc-top-app-bar-fixed": "^0.27.0",
+    "@material/web": "^2.3.0",
+    "@shoelace-style/shoelace": "^2.20.1",
+    "app-datepicker-rtl": "^5.0.1",
+    "lit": "^3.2.1",
+    "marked": "^17.0.2",
+    "playwright": "^1.36.0"
+  },
+  "devDependencies": {
+    "@open-wc/testing": "^4.0.0",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@web/dev-server": "^0.4.6",
+    "@web/test-runner": "^0.19.0",
+    "@web/test-runner-playwright": "^0.11.0",
+    "rollup": "^4.39.0"
+  },
+  "overrides": {
+    "@web/test-runner-playwright": {
+      "playwright": "1.36.0"
+    }
+  }
+}

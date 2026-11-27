@@ -1,0 +1,364 @@
+image:https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/badges/main/pipeline.svg[link="https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/-/commits/main",title="pipeline status"] image:https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/badges/main/coverage.svg[link="https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/-/commits/main",title="coverage report"]
+
+|============================
+|Nom abrégé | Code QualiParc | Domaine.Application SECU | Wiki
+
+| **sidp-web-components** |
+1xxxxx |
+N/A |
+https://prod.etat-ge.ch/wikiadm/display/BDCSIDP/XXXX
+|============================
+
+== Documentation
+
+Bibliothèque de Composants Web communs aux projets SIDP.
+
+https://lit.dev/[Lit] est utilisée pour construire les composants.
+
+=== Utilisation
+
+Cette bibliothèque peut être utilisée par d'autres applications web.
+Pour cela, il faut :
+
+1- Ajouter la dépendence maven de la bibliothèque :
+
+[source,shell]
+----
+  <dependency>
+      <groupId>ch.ge.sidp.shared</groupId>
+      <artifactId>sidp-web-components</artifactId>
+      <version>1.0.0</version>
+  </dependency>
+----
+
+2- Ajouter le lien vers le fichier javascript de la bibliothèque (dans notre cas, effectué avec Thymeleaf)
+
+[source,html]
+----
+<head>
+    <script type="module" th:src="@{/webjars/sidp-web-components/index.js}"></script>
+</head>
+----
+
+=== Composants
+
+|============================
+| Composant implémenté | Composant wrappé | Librairie | Design system
+
+| link:docs/sidp-alert/sidp-alert.md[sidp-alert]
+| https://shoelace.style/components/alert.md[sl-alert]
+| https://shoelace.style/[Shoelace]
+| Material 3
+
+| link:docs/sidp-button/sidp-button.md[sidp-button]
+| https://github.com/material-components/material-web/blob/main/docs/components/button.md[md-button]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-button-group/sidp-button-group.md[sidp-button-group]
+| N/A
+| N/A
+| Material 3
+
+| link:docs/sidp-checkbox/sidp-checkbox.md[sidp-checkbox]
+| https://github.com/material-components/material-web/blob/main/docs/components/checkbox.md[md-checkbox]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-circular-progress/sidp-circular-progress.md[sidp-circular-progress]
+| https://github.com/material-components/material-web/blob/main/docs/components/circular-progress.md[md-circular-progress]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-combobox/sidp-combobox.md[sidp-combobox]
+| N/A
+| N/A
+| Material 3 (incomplet)
+
+| link:docs/sidp-dialog/sidp-dialog.md[sidp-dialog]
+| https://github.com/material-components/material-web/blob/main/docs/components/dialog.md[md-dialog]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-drawer/sidp-drawer.md[sidp-drawer]
+| https://github.com/material-components/material-web/blob/mwc/packages/drawer/README.md[mwc-drawer]
+| https://github.com/material-components/material-web/tree/mwc[Material Web]
+| Material 2
+
+| link:docs/sidp-icon/sidp-icon.md[sidp-icon]
+| https://github.com/material-components/material-web/blob/main/docs/components/icon.md[md-icon]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-icon-button/sidp-icon-button.md[sidp-icon-button]
+| https://github.com/material-components/material-web/blob/main/docs/components/icon-button.md[md-icon-button]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-linear-progress/sidp-linear-progress.md[sidp-linear-progress]
+| https://github.com/material-components/material-web/blob/main/docs/components/linear-progress.md[linear-progress]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-list/sidp-list.md[sidp-list]
+| https://github.com/material-components/material-web/tree/main/list[md-list]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-menu/sidp-menu.md[sidp-menu]
+| https://github.com/material-components/material-web/tree/main/menu[md-menu]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-radio/sidp-radio.md[sidp-radio]
+| https://github.com/material-components/material-web/blob/main/docs/components/radio.md[md-radio]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-select/sidp-select.md[sidp-select]
+| https://github.com/material-components/material-web/tree/main/select[md-select]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-snackbar/sidp-snackbar.md[sidp-snackbar]
+| https://github.com/material-components/material-web/blob/mwc/packages/snackbar/README.md[mwc-snackbar]
+| https://github.com/material-components/material-web/tree/mwc[Material Web]
+| Material 2
+
+| link:docs/sidp-tabs/sidp-tabs.md[sidp-tabs]
+| https://github.com/material-components/material-web/tree/main/tabs[md-tabs]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-text-field/sidp-text-field.md[sidp-text-field]
+| https://github.com/material-components/material-web/tree/main/textfield[md-text-field]
+| https://github.com/material-components/material-web[Material Web]
+| Material 3
+
+| link:docs/sidp-top-app-bar/sidp-top-app-bar.md[sidp-top-app-bar]
+| https://github.com/material-components/material-web/blob/mwc/packages/top-app-bar-fixed/README.md[mwc-top-app-bar-fixed]
+| https://github.com/material-components/material-web/tree/mwc[Material Web]
+| Material 2
+
+| link:docs/sidp-tree/sidp-tree.md[sidp-tree]
+| N/A
+| N/A
+| Material 3
+|============================
+
+== Thème
+
+Cette bibliothèque met également à disposition une feuille de styles.
+
+Pour l'utiliser à partir du WebJAR et avec Thymeleaf (notre cas d'utilisation) :
+[source,html]
+----
+<head>
+    <link rel="stylesheet" th:href="@{/webjars/sidp-web-components/css/sidp-base.css}"/>
+</head>
+----
+
+Cette feuille de styles contient :
+
+- la font des symboles (icônes) Material
+- des styles spécifiques aux tableaux (voir link:docs/sidp-table/sidp-table.md[sidp-table.md])
+- des tokens CSS surchargeant les tokens utilisés par les composants Material 3 (voir liste ci-dessous)
+
+=== Tokens CSS
+
+[cols="1s,2a",width="100%"]
+|============================
+| --sidp-primary | Couleur principale du thème. Sera utilisée par tous les composants.
+| --sidp-primary-container | Couleur principale des conteneurs. Le token Material correspondant n'étant pas détaillé dans leur doc, nous ne sommes pas sûrs de son utilité...
+| --sidp-on-primary | Couleur du texte affiché sur la couleur principale. Ex : le texte d'un bouton "filled"
+| --sidp-on-primary-container | Couleur du texte affiché sur la couleur principale des conteneurs. Le token Material correspondant n'étant pas détaillé dans leur doc, nous ne sommes pas sûrs de son utilité...
+| --sidp-secondary | Couleur secondaire du thème.
+| --sidp-secondary-container | Couleur secondaire des conteneurs. Le token Material correspondant n'étant pas détaillé dans leur doc, nous ne sommes pas sûrs de son utilité...
+| --sidp-on-secondary | Couleur du texte affiché sur la couleur secondaire.
+| --sidp-on-secondary-container | Couleur du texte affiché sur la couleur secondaire des conteneurs. Le token Material correspondant n'étant pas détaillé dans leur doc, nous ne sommes pas sûrs de son utilité...
+| --sidp-error | Couleur d'erreur du thème.
+| --sidp-error-container | Couleur d'erreur des conteneurs. Le token Material correspondant n'étant pas détaillé dans leur doc, nous ne sommes pas sûrs de son utilité...
+| --sidp-on-error | Couleur du texte affiché sur la couleur d'erreur.
+| --sidp-on-error-container | Couleur du texte affiché sur la couleur d'erreur des conteneurs. Le token Material correspondant n'étant pas détaillé dans leur doc, nous ne sommes pas sûrs de son utilité...
+|============================
+
+== Développement
+
+[cols="1s,2a",width="100%"]
+|============================
+|Gestion de source | https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components
+|Intégration continue (GitLab CI) | https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/-/pipelines
+|SonarQube | https://sonarqube.devops.etat-ge.ch/sonarqube/dashboard?id=DEVELOPPEUR-SIDP_shared_sidp-web-components
+|GoCD | https://prod.etat-ge.ch/go::
+Configuration:: https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/xxxxx
+Pipelines :: https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-EXPLOITATION/gocd/gocd-sidp-yaml-config/-/tree/master/pipelines
+|============================
+
+=== Exécution locale
+
+Une configuration Web Dev Server est disponible pour les tests en local.
+Le serveur pointe sur le fichier `src/components/demo.html` utilisé pour afficher les composants implémentés.
+
+Voir le fichier `web-dev-server.config.js` pour la configuration du serveur Web Dev.
+
+[source,shell]
+----
+# installe les dépendances du projet
+npm install
+# démarre le serveur Web et ouvre un nouvel onglet dans le navigateur
+npm run start
+----
+
+=== Exécution des tests
+
+[source,shell]
+----
+# installer Playwright
+npm install playwright
+# installer les navigateurs sur lesquels Playwright exécute les tests
+npx playwright install
+# lancer les tests
+npm run test
+# lancer les tests en watch mode
+npm run test:watch
+----
+
+==== Installation de Playwright
+
+L'installation de Playwright et de ces naviguateurs est nécessaire pour exécuter les tests.
+Seulement cette installation est souvent chaotique en raison du proxy.
+
+L'approche est de tenter d'installer l'installation classique, ci dessus, et en cas d'échec, de suivre la procédure ci-dessous.
+
+Faire ainsi indiquera les urls qui ne sont pas accéssibles
+
+
+===== Installation de Playwright en téléchargant les naviguateurs manuellement
+
+La procédure est :
+- Téléchargement manuels des naviguateurs
+- Définition des variables systèmes PLAYWRIGHT_BROWSERS_PATH et PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD
+- installation
+
+====== Téléchargement manuels des naviguateurs
+En cas d'échec via npm
+il est noté des erreurs du type
+
+[comment]
+----
+Downloading Chromium 115.0.5790.75 (playwright build v1071) from https://playwright.azureedge.net/builds/chromium/1071/chromium-win64.zip
+----
+
+- Télécharger les naviguateurs via les urls indiqués
+- Placer les fichiers zip téléchargés dans un répertoire se terminant obligatoirement par \windows\
+
+Exemple :
+D:\browsers-playwright\windows\chromium-linux.zip
+D:\browsers-playwright\windows\firefox-win64.zip
+
+====== Définition des variables systèmes PLAYWRIGHT_BROWSERS_PATH et PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD
+mettre les variables d'environnements suivantes en place :
+
+[source,shell]
+----
+set PLAYWRIGHT_BROWSERS_PATH=D:\browsers-playwright\windows
+set PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=true
+----
+
+verification avec
+
+[source,shell]
+----
+env | grep PLAYWRIGHT
+----
+
+====== Installation
+[source,shell]
+----
+npm install --loglevel verbose --prefer-offline
+----
+
+==== Environnement pour l'éxecution locale
+
+===== Version des logiciels
+
+|===
+|Logiciel |Version
+| node | mini 18.16.0
+| npm | mini 9.8.1
+|===
+
+à vérifier avec
+
+[source,shell]
+----
+node -v && npm -v
+----
+
+====== gestion des versions avec NVS (Node Version Switcher)
+Installez et utilisez la commande "nvs" pour installer et changer rapidement de version de node et de npm
+
+[source,shell]
+----
+scoop install nvs
+set NODE_EXTRA_CA_CERTS=D:\certificats\ge-app.pem
+set HTTP_PROXY=http://127.0.0.1:3128
+set HTTPS_PROXY=http://127.0.0.1:3128
+----
+
+* 127.0.0.1:3128 est ici le proxy cntlm
+
+===== PNPM Attention
+
+❌ Ne pas utiliser pnpm !
+
+Définitivement NON, playwright ne fonctionne ensuite pas correctement, il ne retrouve pas correctement les navigateurs
+
+==== Docker (optionnel)
+*L'utilisation de Docker n'est pas nécessaire si on a installé, comme demandé précédemment, une version correcte de Node et Npm*
+
+un Dockerfile existe dans /docker, celui-ci permet de créer une image Node, Npm et ainsi l'utiliser pendant les devs
+
+Voir les commentaires dans le fichier Dockerfile pour construire l'image
+
+Ensuite pour faire un npm start
+
+[source,shell]
+----
+docker run -it -p 8000:8080 -v D:/workspace/DEVELOPPEUR-SIDP/shared/sidp-web-components:/app sidp-web-components-image npm start
+----
+
+=== Construire le projet
+
+Le projet est construit en WebJar par Maven.
+
+Pour construire et créer une version SNAPSHOT, afin de tester dans les projets qui utilisent cette librairie :
+ - `mvn clean package`
+
+Puis pour rendre disponible dans le dépot maven local à tout pom qui le met en dépendance :
+ - `mvn clean install`
+
+
+https://rollupjs.org/[Rollup.js] est utilisé pour construire un fichier JavaScript minifié qui sera ensuite importé dans les pages Web utilisant nos composants.
+
+Voir le fichier `rollup.config.js` pour la configuration du builder.
+
+=== Mise à jour des symboles Material
+
+Remplacer `src/fonts/material-symbols-outlined.woff2` avec la police WOFF2 référencée dans cette
+https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap[CSS].
+
+=== Release
+
+Se rendre sur la https://git.devops.etat-ge.ch/gitlab/DEVELOPPEUR-SIDP/shared/sidp-web-components/-/releases[page de release GitLab du projet] et cliquer sur **New release**.
+
+- Saisir le tag de release (ex : 1.0.0) et cliquer sur **Create tag**
+- Sélectionner la branche **main**
+- Ajouter un message de tag (ex : Release 1.0.0)
+- Ajouter un message de release (ex : Release 1.0.0)
+- Sélectionner le milestone correspondant à la prochaine opération
+- Laisser la date du jour
+- Si besoin, ajouter des Release notes
+- Cliquer sur **Create release**
+
+La création du tag va déclencher un nouveau pipeline avec la release en dernier job.

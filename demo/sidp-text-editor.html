@@ -1,0 +1,31 @@
+<div class="sidp-components">
+    <h1>Éditeur de texte</h1>
+
+    <form id="form-text-editor">
+        <h2>Version input</h2>
+        <sidp-text-editor name="input" label="Label" placeholder="placeholder"></sidp-text-editor>
+        <br>
+
+        <h2>Version textarea</h2>
+        <sidp-text-editor type="textarea"
+                          rows="4"
+                          name="textarea"
+                          label="Label"
+                          maxLength="1000"></sidp-text-editor>
+
+        <br>
+        <br>
+        <sidp-button type="reset" outlined>reset</sidp-button>
+        <sidp-button filled>submit</sidp-button>
+        <br>
+        <br>
+        <span id="input-value" style="display: none;"></span>
+        <span id="textarea-value" style="display: none;"></span>
+    </form>
+
+    <style>
+        #form-text-editor > * {
+            width: 100%;
+        }
+    </style>
+</div>

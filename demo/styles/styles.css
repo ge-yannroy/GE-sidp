@@ -1,0 +1,33 @@
+@import "/src/css/sidp-base.css";
+@import "font-roboto.css";
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+}
+
+#nav-menu {
+    display: grid;
+    height: 100%;
+    --sidp-icon-size: 1.75rem;
+    --sidp-list-container-color: rgba(210, 220, 230, 0.1);
+}
+
+main {
+    padding: 0.5rem 1.25rem 1rem 1.25rem !important;
+}
+
+.demo {
+    display: flex;
+    flex-flow: row wrap;
+    column-gap: 2em;
+}
+
+.sidp-components {
+    display: flex;
+    flex-flow: column wrap;
+    row-gap: .5em;
+    width: 100%;
+}

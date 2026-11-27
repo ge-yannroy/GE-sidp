@@ -1,0 +1,27 @@
+<div class="sidp-components">
+    <h1>Sélecteur de date</h1>
+    <h2>Défaut</h2>
+    <div>
+        <sidp-date-picker autofocus></sidp-date-picker>
+    </div>
+    <h2>Customisé</h2>
+    <p>Le 2023-08-10 est présélectionné et les dates sont limitées entre 2023-08-08 et 2023-08-22.</p>
+    <p>Le date-picker est redimensionné à 0.7 </p>
+    <div>
+        <sidp-date-picker min="2023-08-08"
+                          max="2023-08-22"
+                          value="10.08.2023"
+                          first-day-of-week=1
+                          disabled-days="0,6"
+                          style="--sidp-date-picker-scale: 0.7;">
+        </sidp-date-picker>
+    </div>
+    <h2>Disabled</h2>
+    <div>
+        <sidp-date-picker disabled></sidp-date-picker>
+    </div>
+    <h2>En erreur</h2>
+    <div>
+        <sidp-date-picker error="Veuillez saisir une valeur !"></sidp-date-picker>
+    </div>
+</div>

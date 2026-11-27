@@ -1,0 +1,49 @@
+<div class="sidp-components">
+    <h1>Liste</h1>
+    <h2>Défaut</h2>
+    <div style="width: 200px">
+        <sidp-list>
+            <sidp-list-item text="Élément 1"></sidp-list-item>
+            <sidp-list-item text="Élément 2" description="Description du texte"></sidp-list-item>
+            <sidp-list-item text="Élément 3" description="Description du texte sur plusieurs lignes">
+            </sidp-list-item>
+        </sidp-list>
+    </div>
+    <h2>Avec icône</h2>
+    <h3>Avant le texte</h3>
+    <sidp-list>
+        <sidp-list-item text="Souris">
+            <sidp-icon slot="start">mouse</sidp-icon>
+        </sidp-list-item>
+        <sidp-list-item text="Clavier">
+            <sidp-icon slot="start">keyboard</sidp-icon>
+        </sidp-list-item>
+    </sidp-list>
+    <h3>Après le texte</h3>
+    <sidp-list>
+        <sidp-list-item text="Souris">
+            <sidp-icon slot="end">mouse</sidp-icon>
+        </sidp-list-item>
+        <sidp-list-item text="Clavier">
+            <sidp-icon slot="end">keyboard</sidp-icon>
+        </sidp-list-item>
+    </sidp-list>
+    <h2>Indicateur de sélection</h2>
+    <sidp-list selectable>
+        <sidp-list-item text="Souris" selected>
+            <sidp-icon slot="start">mouse</sidp-icon>
+        </sidp-list-item>
+        <sidp-list-item text="Clavier">
+            <sidp-icon slot="start">keyboard</sidp-icon>
+        </sidp-list-item>
+    </sidp-list>
+    <h2>Utilisation du champ "value"</h2>
+    <sidp-list selectable name="myList" value="2">
+        <sidp-list-item text="Souris" value="1">
+            <sidp-icon slot="start">mouse</sidp-icon>
+        </sidp-list-item>
+        <sidp-list-item text="Clavier" value="2">
+            <sidp-icon slot="start">keyboard</sidp-icon>
+        </sidp-list-item>
+    </sidp-list>
+</div>

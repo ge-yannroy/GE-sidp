@@ -1,0 +1,4 @@
+# Cette directive signifie que tous les fichiers doivent être traités comme des fichiers de texte
+# et que les fins de ligne doivent être converties en CRLF lorsque les fichiers sont ajoutés dans Git
+* text=auto eol=crlf
+
